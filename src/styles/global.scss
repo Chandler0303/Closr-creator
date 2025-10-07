@@ -1,0 +1,50 @@
+$container-max-width: 1200px;
+$card-bg: #fff;
+$card-radius: 0.6rem;
+$card-padding: 1rem;
+$shadow-color: rgba(16,24,40,0.06);
+
+*{
+  color: #1F1F1F;
+  box-sizing: border-box;
+  font-family: Gotham;
+}
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+  padding: 0;
+}
+body {
+  margin: 0;
+  background: #fff;
+}
+.el-input__inner,
+.el-textarea__inner{
+  color: #1F1F1F;
+  font-family: Gotham;
+}
+/* 公共容器 */
+.container {
+  max-width: $container-max-width;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* 卡片 */
+.card {
+  background: $card-bg;
+  border-radius: $card-radius;
+  padding: $card-padding;
+  box-shadow: 0 6px 18px $shadow-color;
+}
+
+/* 移动端重写 */
+@media (max-width: 768px) {
+  .container {
+    padding: 0.5rem;
+  }
+
+  .card {
+    padding: 0.8rem;
+    border-radius: 0.4rem;
+  }
+}
